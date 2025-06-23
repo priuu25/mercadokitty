@@ -1,0 +1,40 @@
+ body{
+    background-color:rgb(255, 208, 224);
+
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 2%;
+    font-weight: bold;
+    background-color: rgb(255, 173, 218);
+    border-radius: 50px;
+    box-shadow: 0px 2px 2px rgba(143, 35, 98, 0.274);
+
+}
+ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+ul li{
+    display: inline-block; 
+    padding: 0px 20px ;
+}
+    a{
+        color: rgb(255, 0, 149);
+        text-decoration:wavy;
+    }
+
+    a:hover{
+        color: rgb(255, 83, 149);
+    }
+h1{
+    color: rgb(255, 0, 98);
+}
+.conteiner{  
+display: flex;
+margin-left: 10xp10;
+}
+
