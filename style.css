@@ -35,6 +35,27 @@ h1{
 }
 .conteiner{  
 display: flex;
-margin-left: 10xp10;
+margin-top: 2%;
+
+}
+.card{
+    margin-left: 5%;
 }
 
+img{
+    height: 200px;
+}
+
+.conteiner2{  
+display: flex;
+margin-top: 2%;
+}
+
+.conteiner3{
+    display: flex;
+    margin-top: 2%;
+}
+.conteiner4{
+    display: flex;
+    margin-top: 2%;
+}
