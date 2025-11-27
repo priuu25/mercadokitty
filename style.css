@@ -1,61 +1,67 @@
- body{
-    background-color:rgb(255, 208, 224);
-
+body {
+    background: linear-gradient(135deg, rgb(255, 208, 224), rgb(255, 173, 218));
+    min-height: 100vh;
 }
-nav{
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 20px 2%;
-    font-weight: bold;
+
+nav {
     background-color: rgb(255, 173, 218);
-    border-radius: 50px;
-    box-shadow: 0px 2px 2px rgba(143, 35, 98, 0.274);
+    padding: 12px 20px;
+    border-radius: 15px;
+    margin: 15px;
+    box-shadow: 0px 3px 6px rgba(143, 35, 98, 0.3);
+}
 
+.nav-link, .navbar-brand, .dropdown-item {
+    color: rgb(255, 0, 149) !important;
+    font-weight: bold;
 }
-ul{
-    list-style: none;
-    padding: 0;
-    margin: 0;
-}
-ul li{
-    display: inline-block; 
-    padding: 0px 20px ;
-}
-    a{
-        color: rgb(255, 0, 149);
-        text-decoration:wavy;
-    }
 
-    a:hover{
-        color: rgb(255, 83, 149);
-    }
-h1{
+.nav-link:hover, .dropdown-item:hover {
+    color: rgb(255, 83, 149) !important;
+}
+
+.dropdown-menu {
+    background-color: rgb(255, 220, 235);
+    border: 1px solid rgb(255, 140, 200);
+}
+
+.container, .conteiner2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.card {
+    background-color: rgb(255, 230, 240);
+    border: 2px solid rgb(255, 170, 210);
+    border-radius: 12px;
+    box-shadow: 0px 3px 6px rgba(143, 35, 98, 0.3);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-bottom: 2px solid rgb(255, 170, 210);
+}
+
+.btn-primary {
+    background-color: rgb(255, 105, 180);
+    border-color: rgb(255, 105, 180);
+}
+
+.btn-primary:hover {
+    background-color: rgb(255, 70, 150);
+    border-color: rgb(255, 70, 150);
+}
+
+h1 {
     color: rgb(255, 0, 98);
-}
-.conteiner{  
-display: flex;
-margin-top: 2%;
-
-}
-.card{
-    margin-left: 5%;
-}
-
-img{
-    height: 200px;
-}
-
-.conteiner2{  
-display: flex;
-margin-top: 2%;
-}
-
-.conteiner3{
-    display: flex;
-    margin-top: 2%;
-}
-.conteiner4{
-    display: flex;
-    margin-top: 2%;
+    margin-top: 20px;
 }
